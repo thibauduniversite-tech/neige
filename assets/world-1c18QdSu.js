@@ -1,4 +1,4 @@
-import{g as ft}from"./index-CbnmEUAq.js";/**
+import{g as ft}from"./index-Bl5urOGg.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
